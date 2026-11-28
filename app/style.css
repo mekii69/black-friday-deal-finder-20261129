@@ -1,0 +1,46 @@
+:root { --ink: #1a1d21; --muted: #5b6470; --paper: #fffdf7; --card: #ffffff; --line: #e4ddd0; --red: #c2272d; --green: #1e6b3a; --amber: #8a5a00; --accent: #0b4f8a; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--paper); color: var(--ink); line-height: 1.45; }
+a { color: var(--accent); }
+header.top { background: #141414; color: #fff; padding: 14px 18px; display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; }
+header.top a { color: #ffd23f; text-decoration: none; font-weight: 800; font-size: 1.25rem; letter-spacing: .02em; }
+header.top span { color: #d8d8d8; font-size: .9rem; }
+main { max-width: 1080px; margin: 0 auto; padding: 18px 16px 30px; }
+footer { max-width: 1080px; margin: 0 auto; padding: 0 16px 26px; color: var(--muted); font-size: .85rem; }
+h1 { font-size: 1.7rem; line-height: 1.2; margin: .2em 0 .3em; }
+.lede { color: var(--muted); max-width: 62ch; }
+form#controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px; margin: 14px 0 8px; }
+form#controls label { display: flex; flex-direction: column; gap: 4px; font-size: .8rem; font-weight: 700; color: var(--muted); }
+form#controls label.check { flex-direction: row; align-items: center; padding-bottom: 8px; }
+input[type="search"], select { font: inherit; color: var(--ink); padding: 8px 10px; border: 1px solid #b9b2a4; border-radius: 7px; background: #fff; min-width: 150px; }
+input[type="search"] { min-width: 220px; }
+button { font: inherit; font-weight: 700; background: var(--red); color: #fff; border: 0; border-radius: 7px; padding: 9px 16px; cursor: pointer; }
+.count { color: var(--muted); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; margin-top: 10px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 6px; }
+.card h3 { margin: 0; font-size: 1.02rem; line-height: 1.3; }
+.card h3 a { color: var(--ink); text-decoration: none; }
+.card h3 a:hover { text-decoration: underline; }
+.meta { margin: 0; color: var(--muted); font-size: .88rem; }
+.price { margin: 0; font-size: 1.25rem; font-weight: 800; }
+.price s { color: var(--muted); font-weight: 400; font-size: 1rem; }
+.price b { color: var(--red); font-size: .95rem; }
+.price.big { font-size: 1.7rem; }
+.save { margin: 0; font-weight: 700; color: var(--green); }
+.checked { margin: 0; color: var(--muted); font-size: .8rem; }
+.store-link { font-weight: 700; }
+.big-link { font-size: 1.1rem; }
+.signal { margin: 0; font-size: .78rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
+.signal-new-low { color: var(--green); }
+.signal-strong { color: var(--accent); }
+.signal-good { color: var(--amber); }
+.empty { background: #fff; border: 1px dashed var(--line); border-radius: 10px; padding: 18px; }
+.method { color: var(--muted); font-size: .88rem; max-width: 75ch; }
+.detail { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px; }
+.detail h2 { font-size: 1.05rem; margin-top: 1.2em; }
+@media (max-width: 560px) {
+  h1 { font-size: 1.4rem; }
+  input[type="search"] { min-width: 0; width: 100%; }
+  form#controls label { flex: 1 1 44%; }
+  .grid { grid-template-columns: 1fr; }
+}
